@@ -35,7 +35,7 @@
     "node-cron": "^3.0.3",
     "on-finished": "^2.3.0",
     "on-headers": "^1.0.2",
-    "sharp": "0.31.1",
+    "sharp": "0.32.6",
     "uuid": "^10.0.0",
     "winston": "^3.14.2"
   },
